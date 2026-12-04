@@ -1,0 +1,6 @@
+{
+  "name": "CareerCompass AI",
+  "description": "Personal AI Career Operating System guiding students from Class 10 through college and into their first job.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
